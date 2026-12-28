@@ -1,0 +1,6 @@
+{
+  "name": "Apex Realm",
+  "description": "An open-world reptile survival and evolution game starring dragons, dinosaur carnivores, giant snakes, and monitor lizards across four living biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

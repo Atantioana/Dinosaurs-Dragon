@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Apex Realm</string>
+    <string name="title_subtitle">Four Primordial Realms. One Sovereign.</string>
+    <string name="action_enter_world">Enter Realm</string>
+    <string name="action_species">Lineages</string>
+    <string name="action_codex">Field Codex</string>
+    <string name="action_resume">Resume Hunt</string>
+    <string name="action_restart">Hunt Again</string>
+    <string name="action_main_menu">Sanctuary</string>
+    <string name="action_continue_hunt">Keep Hunting</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_sound_on">Mute audio</string>
+    <string name="action_sound_off">Enable audio</string>
+    <string name="action_close">Close</string>
+    <string name="action_sprint">Dash</string>
+    <string name="label_paused">Hunt Paused</string>
+    <string name="label_defeated">Fallen in the Wild</string>
+    <string name="label_victory">Sovereign of the Realm</string>
+    <string name="label_best_score">Best %1$d</string>
+    <string name="label_stage">Stage %1$d</string>
+    <string name="label_crowns">%1$d/4</string>
+    <string name="label_choose_lineage">Choose Your Lineage</string>
+    <string name="label_choose_variant">Morph Variant</string>
+    <string name="label_stat_might">Might</string>
+    <string name="label_stat_speed">Speed</string>
+    <string name="label_stat_armor">Armor</string>
+    <string name="label_codex_title">Realm Field Codex</string>
+    <string name="label_codex_biomes">Biomes &amp; Apex Bosses</string>
+    <string name="label_tip_controls">Drag left to prowl. Tap right to strike, unleash specials, or dash.</string>
+    <string name="label_hint_boss_defeated">Boss Trophy Claimed</string>
+    <string name="label_hint_boss_active">Apex Predator Roaming</string>
+    <string name="label_run_score">Biomass %1$d</string>
+    <string name="label_kills">Hunted %1$d</string>
+    <string name="label_evolution_up">Evolved to Stage %1$d!</string>
+    <string name="cd_player_species">Playable creature portrait for %1$s</string>
+    <string name="cd_minimap">Live biome and predator radar map</string>
+</resources>
